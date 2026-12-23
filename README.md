@@ -54,7 +54,3 @@ Short version, details in [docs/TIL.md](docs/TIL.md):
 * [Wargus](https://github.com/Wargus/wargus) and [Stratagus](https://github.com/Wargus/stratagus), GPL-2.0. They do the heavy lifting.
 * Warcraft II is a trademark of Blizzard Entertainment. This project is not affiliated with or endorsed by Blizzard. You must own a copy of the game.
 * Scripts in this repo are MIT licensed, see [LICENSE](LICENSE).
-
-## Support
-
-If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
